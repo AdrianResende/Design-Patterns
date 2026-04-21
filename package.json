@@ -1,0 +1,17 @@
+{
+  "name": "padroes-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplos dos padroes Prototype, Decorator e Command em TypeScript.",
+  "scripts": {
+    "prototype": "ts-node patterns/prototype/src/main.ts",
+    "decorator": "ts-node patterns/decorator/src/main.ts",
+    "command": "ts-node patterns/command/src/main.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
